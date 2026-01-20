@@ -21,6 +21,8 @@ body {
 header {
   padding-bottom: 20px;
   border-bottom: 1px solid #d1d1d1;
+  display: flex;
+  gap: 20px;
 }
 
 nav > a {
@@ -46,3 +48,51 @@ footer {
 /* ================================ */
 /* Add your CSS below this line */
 /* ================================ */
+
+h1 {
+  padding: 40px 0 40px 0;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 40px;
+}
+
+section {
+  display: flex;
+  gap: 40px;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+}
+
+.products {
+  flex: 1;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
